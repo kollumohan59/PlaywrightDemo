@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","12157","login","chromium","2026-04-15","passed","2026-04-15","","login.spec.ts","",""
+"","4436","wrong username","chromium","2026-04-15","passed","2026-04-15","","login.spec.ts","",""
+"","11419","wrong password","chromium","2026-04-15","passed","2026-04-15","","login.spec.ts","",""
